@@ -1,0 +1,54 @@
+.custom-navbar {
+  background: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 8px 0;
+}
+.nav-link-custom:hover {
+    background-color:#639ef6;
+    color: white !important;
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+.nav-link-custom.active {
+    background-color: #1e6ce0;
+    color: white !important;
+      border-radius: 8px;
+    padding: 8px 12px;
+}
+.login-card {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+}
+#dropdown-basic::after {
+    display: none !important;
+}
+.login-header {
+  background: transparent;
+  border-bottom: none;
+  text-align: center;
+  padding-top: 20px;
+}
+
+.logo-img {
+  height: 50px;
+}
+
+.custom-input {
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.login-btn {
+  background: linear-gradient(135deg, #4f46e5, #06b6d4);
+  border: none;
+  padding: 10px;
+  font-weight: bold;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  transform: scale(1.02);
+  opacity: 0.95;
+}
